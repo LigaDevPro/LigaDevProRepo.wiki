@@ -11,8 +11,8 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 ## 📚 Contenido de la Wiki
 
 - [📋 Registro y Novedades del equipo](https://github.com/LigaDevPro/LigaDevProRepo/wiki/Registro-y-Novedades-del-Equipo)
-- [📄 Documento IEEE830 (hasta 3.1.1)](https://github.com/LigaDevPro/LigaDevProRepo/wiki/Documento-IEEE830)
-- [🧩 Plantilla de Historias de Usuario](https://github.com/LigaDevPro/LigaDevProRepo/wiki/Historias-de-Usuario)
+- [📄 Documento IEEE830](https://github.com/LigaDevPro/LigaDevProRepo/wiki/Documento-IEEE830)
+- [🧩 Historias de Usuario](https://github.com/LigaDevPro/LigaDevProRepo/wiki/Historias-de-Usuario)
 
 ---
 
