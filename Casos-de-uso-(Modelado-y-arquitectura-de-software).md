@@ -23,6 +23,8 @@ Permite a una persona crear una cuenta en el sistema para participar en la gesti
 - El nuevo usuario queda registrado en la base de datos del sistema.
 - El usuario podrá iniciar sesión posteriormente.
 
+![CASO1](https://github.com/user-attachments/assets/61a9d5ae-16a6-42f7-a28f-328b9f6592fa)
+
 ---
 
 ## Caso de Uso 2: Crear Torneo
@@ -50,6 +52,9 @@ Permite a un administrador del sistema crear un nuevo torneo. Se definen sus car
 ### ✅ Postcondiciones
 - El nuevo torneo queda registrado en el sistema y disponible para agregar equipos y programar partidos.
 
+![CASO2](https://github.com/user-attachments/assets/ba435c90-689a-45ab-a616-5eeadb429d66)
+
+
 ---
 
 ## Caso de Uso 3: Registrar Resultado de Partido
@@ -75,3 +80,6 @@ Permite cargar el resultado final de un partido disputado dentro de un torneo, i
 ### ✅ Postcondiciones
 - El partido queda marcado como “Finalizado”.
 - La tabla de posiciones y métricas del torneo se actualizan automáticamente.
+
+![CASO3](https://github.com/user-attachments/assets/3b59a696-d1fa-4233-8ed0-e34ad3f8ad75)
+
