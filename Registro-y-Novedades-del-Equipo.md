@@ -16,3 +16,11 @@ Se sigue una metodología ágil basada en Scrum con reuniones mensuales y revisi
 - **18/04/2025**: Se completa el documento IEEE830. / Ignacio Matías Cantoni - Scaccia Miguel.
 - **20/04/2025**: Se crea el Product Backlog inicial. / Ceballos Agustin - Rojas Walter Rodrigo.
 - **23/04/2025**: Se definieron historias de usuario con criterios de aceptación. / Ignacio Matías Cantoni - Machado Juan Manuel - Peralta Pablo.
+- **30/04/2025**: Se Creó la sección home (html,css). / Ceballos Agustin.
+- **07/05/2025**: Se Creó la sección dashboard (html,css) + Crud. / Ignacio Matías Cantoni.
+- **10/05/2025**: Se Creó la sección login (html,css). / Machado Juan Manuel - Peralta Pablo.
+- **13/05/2025**: Se Creó la sección quienes somos (html,css). / Scaccia Miguel - Rojas Walter Rodrigo.
+- **18/05/2025**: Se definieron las issues con sus respectivos criterios (aclaracion: El project no coincide con el listado de las issues porque tuvimos dificultades con la misma). / Scaccia Miguel - Rojas Walter Rodrigo.
+- **18/05/2025**: Se creó el projects (kanban). / Scaccia Miguel.
+
+
