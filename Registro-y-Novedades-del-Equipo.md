@@ -22,6 +22,6 @@ Se sigue una metodología ágil basada en Scrum con reuniones mensuales y revisi
 - **13/05/2025**: Se Creó la sección quienes somos (html,css). / Scaccia Miguel - Rojas Walter Rodrigo.
 - **18/05/2025**: Se definieron las issues con sus respectivos criterios (aclaracion: El project no coincide con el listado de las issues porque tuvimos dificultades con la misma). / Scaccia Miguel - Rojas Walter Rodrigo.
 - **18/05/2025**: Se creó el projects (kanban). / Scaccia Miguel.
-- **18/04/2025**: Se actualizó el documento IEEE830. / Ignacio Matías Cantoni.
+- **18/05/2025**: Se actualizó el documento IEEE830. / Ignacio Matías Cantoni.
 
 
