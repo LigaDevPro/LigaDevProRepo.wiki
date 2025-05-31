@@ -63,3 +63,26 @@ La siguiente lista define cuándo una historia de usuario o funcionalidad puede 
 
 💡 Esta definición busca asegurar la **calidad**, **coherencia** y **terminación real** de cada funcionalidad entregada dentro del proyecto.
 
+### Sistema de branching
+
+Nuestro proyecto utiliza un sistema de ramas basado en Git para organizar el desarrollo de manera eficiente y colaborativa. A continuación, se describen las ramas principales y las ramas individuales de los integrantes del equipo.
+
+Ramas Principales
+
+> main
+
+* Rama principal del proyecto.
+* Contiene el código en producción, es decir, la versión estable y funcional que está disponible para el usuario.
+* Solo se actualiza mediante merges desde la rama develop cuando una versión está lista para ser lanzada.
+* No se permite hacer commits directos en esta rama.
+
+> develop
+
+* Rama de integración para el desarrollo activo.
+* Aquí se combinan todas las funcionalidades nuevas y correcciones antes de pasar a producción.
+* Los integrantes del equipo realizan merges desde sus ramas individuales a develop después de revisiones.
+* No se permite hacer commits directos en esta rama; solo se actualiza mediante pull requests aprobados.
+
+### Ramas Individuales
+
+Cada integrante del equipo tiene una rama propia para trabajar en sus tareas asignadas. Estas ramas se crean a partir de develop y se nombran con el nombre del integrante. Una vez completada una funcionalidad, se realiza un pull request hacia develop.
