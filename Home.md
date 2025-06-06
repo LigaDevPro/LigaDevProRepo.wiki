@@ -43,6 +43,14 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 - [ ] Pruebas de integración
 - [ ] Entrega final
 
+---
+## 📋 Registro de Daily de los Sprints
+
+Documentamos las reuniones diarias realizadas, detallando el progreso de las tareas asignadas, los impedimentos identificados, las acciones planificadas y las asistencias de los miembros del equipo.
+[Registro](https://github.com/LigaDevPro/LigaDevProRepo/wiki/Historias-de-Usuario)
+
+---
+
 # ✅ Definition of Done - SIS-TF
 
 La siguiente lista define cuándo una historia de usuario o funcionalidad puede considerarse “terminada” en el proyecto **SIS-TF**:
