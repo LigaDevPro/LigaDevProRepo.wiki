@@ -23,5 +23,10 @@ Se sigue una metodología ágil basada en Scrum con reuniones mensuales y revisi
 - **18/05/2025**: Se definieron las issues con sus respectivos criterios (aclaracion: El project no coincide con el listado de las issues porque tuvimos dificultades con la misma). / Scaccia Miguel - Rojas Walter Rodrigo.
 - **18/05/2025**: Se creó el projects (kanban). / Scaccia Miguel.
 - **18/05/2025**: Se actualizó el documento IEEE830. / Ignacio Matías Cantoni.
+- **21/05/2025**: Se realizó la implementación inicial del diseño responsive en páginas principales. / Ignacio Matías Cantoni, Scaccia Miguel.
+- **26/05/2025**: Se completaron ajustes de media queries y estructura adaptativa. / Rojas Walter Rodrigo, Peralta Pablo.
+- **01/06/2025**: Se testearon los componentes en resoluciones móviles. / Ignacio Matías Cantoni, Juan Manuel Machado.
+- **04/06/2025**: Se realizó la Sprint Review y se documentó el release del Sprint 2 en la Wiki. / *Todos los integrantes presentes.*
+- **08/06/2025**: Se llevó a cabo la Sprint Retrospective del Sprint 2. / *Todos los integrantes presentes.*
 
 
