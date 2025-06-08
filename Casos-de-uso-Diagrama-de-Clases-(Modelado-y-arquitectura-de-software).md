@@ -83,3 +83,7 @@ Permite cargar el resultado final de un partido disputado dentro de un torneo, i
 
 ![CASO3](https://github.com/user-attachments/assets/3b59a696-d1fa-4233-8ed0-e34ad3f8ad75)
 
+# DIAGRAMA DE CLASES
+
+![DIAGRAMA DE CLASES](https://github.com/user-attachments/assets/dc13d648-14e7-4eb7-a379-628bcb039273)
+
