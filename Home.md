@@ -32,6 +32,7 @@ Desarrollar una plataforma web que permita registrar equipos y jugadores, automa
 - HTML, CSS
 - Angular
 - Git / GitHub
+- TypeScript
 
 ---
 
