@@ -89,7 +89,6 @@ Ramas Principales
 * Rama de integración para el desarrollo activo.
 * Aquí se combinan todas las funcionalidades nuevas y correcciones antes de pasar a producción.
 * Los integrantes del equipo realizan merges desde sus ramas individuales a develop después de revisiones.
-* No se permite hacer commits directos en esta rama; solo se actualiza mediante pull requests aprobados.
 
 ### Ramas Individuales
 
